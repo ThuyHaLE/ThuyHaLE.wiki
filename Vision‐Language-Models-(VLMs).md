@@ -1,4 +1,4 @@
-## The Bridge Between Vision and Language
+**The Bridge Between Vision and Language**
 
 ### 1. Motivation
 - **Achieving Human-like Perception**: VLMs aim to replicate the brain's ability to connect visual input (images) with language output (descriptions), enabling machines to process and understand visual data along with associated text.
@@ -9,19 +9,19 @@
 ### 2. Breaking Down Vision-Language Models (VLMs)
 VLMs integrate visual and textual information to perform tasks involving both modalities.
 
-#### Inputs:
+#### Inputs
 - **Images**: Raw or preprocessed images (resized, normalized, etc.).
 - **Text**: Natural language text (sentences, phrases, or questions).
 
-#### Feature Extraction:
+#### Feature Extraction
 - **Visual Features Extraction**: Utilizing convolutional neural networks (CNNs) such as ResNet, EfficientNet, or vision transformers (ViT).
 - **Textual Features Extraction**: Using models like BERT, GPT, or other transformer-based architectures to tokenize and embed text, capturing its semantic meaning.
 
-#### Multimodal Fusion:
+#### Multimodal Fusion
 - Combines visual and textual features through techniques like concatenation, attention mechanisms, or cross-modal transformers. 
   - **Example**: ViLBERT uses two separate transformers for image and text, with cross-attention layers enabling information exchange between the modalities.
 
-#### Training:
+#### Training
 - Involves large datasets containing paired images and text (e.g., image-caption pairs), optimizing the model to minimize differences between predicted outputs and actual labels.
 - **Training Objectives**: Vary based on tasks and may include:
   - Contrastive learning
