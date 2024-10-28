@@ -36,7 +36,7 @@ VLMs integrate visual and textual information to perform tasks involving both mo
   - **Regression Loss**: For visual grounding and image-text retrieval.
   - **Combined Loss Functions**: Allow for handling multiple tasks simultaneously.
 
-#### Outputs:
+#### Outputs
 Depending on the task, various output types can be produced:
 
 - **Textual Outputs**:
