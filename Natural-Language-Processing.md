@@ -39,7 +39,7 @@ Natural Language Processing (NLP) is a crucial subset of NLT, providing core tec
 This overview shows how NLT incorporates a range of methods to handle complex language tasks and how NLP fits as a specialized area within this broader field.
 
 ### Subfields within NLP
-- [**Natural Language Processing (NLP)**](#natural-language-processing-nlp): This is the broad field that includes all methods and technologies for analyzing, understanding, and generating human language data in a way that is valuable for various applications (like translation, sentiment analysis, etc.).
+- [**Natural Language Processing (NLP)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(NLP)): This is the broad field that includes all methods and technologies for analyzing, understanding, and generating human language data in a way that is valuable for various applications (like translation, sentiment analysis, etc.).
 
 - [**Natural Language Understanding (NLU)**](#natural-language-understanding-nlu): NLU is a subfield of NLP focused on interpreting and understanding the meaning behind the language. It deals with sentiment analysis, intent recognition, entity recognition, and syntactic and semantic parsing. NLU enables machines to comprehend the "what" and "why" behind language.
 
