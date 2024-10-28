@@ -9,19 +9,19 @@
 ### 2. Breaking Down Vision-Language Models (VLMs)
 VLMs integrate visual and textual information to perform tasks involving both modalities.
 
-#### Inputs
+#### 2.1 Inputs
 - **Images**: Raw or preprocessed images (resized, normalized, etc.).
 - **Text**: Natural language text (sentences, phrases, or questions).
 
-#### Feature Extraction
+#### 2.2 Feature Extraction
 - **Visual Features Extraction**: Utilizing convolutional neural networks (CNNs) such as ResNet, EfficientNet, or vision transformers (ViT).
 - **Textual Features Extraction**: Using models like BERT, GPT, or other transformer-based architectures to tokenize and embed text, capturing its semantic meaning.
 
-#### Multimodal Fusion
+#### 2.3 Multimodal Fusion
 - Combines visual and textual features through techniques like concatenation, attention mechanisms, or cross-modal transformers. 
   - **Example**: ViLBERT uses two separate transformers for image and text, with cross-attention layers enabling information exchange between the modalities.
 
-#### Training
+#### 2.4 Training
 - Involves large datasets containing paired images and text (e.g., image-caption pairs), optimizing the model to minimize differences between predicted outputs and actual labels.
 - **Training Objectives**: Vary based on tasks and may include:
   - Contrastive learning
@@ -36,7 +36,7 @@ VLMs integrate visual and textual information to perform tasks involving both mo
   - **Regression Loss**: For visual grounding and image-text retrieval.
   - **Combined Loss Functions**: Allow for handling multiple tasks simultaneously.
 
-#### Outputs
+#### 2.5 Outputs
 Depending on the task, various output types can be produced:
 
 - **Textual Outputs**:
