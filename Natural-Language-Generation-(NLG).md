@@ -1,5 +1,3 @@
-# Natural Language Generation (NLG)
-
 **Natural Language Generation (NLG)** aims to convert **structured data** or **input prompts** into coherent and contextually relevant natural language text. Key applications include:
 
 - **Report Generation**: Creating financial reports, weather summaries, and business insights based on raw data.
