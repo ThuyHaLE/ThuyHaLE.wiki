@@ -41,9 +41,9 @@ This overview shows how NLT incorporates a range of methods to handle complex la
 ### Subfields within NLP
 - [**Natural Language Processing (NLP)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(NLP)): This is the broad field that includes all methods and technologies for analyzing, understanding, and generating human language data in a way that is valuable for various applications (like translation, sentiment analysis, etc.).
 
-- [**Natural Language Understanding (NLU)**](#natural-language-understanding-nlu): NLU is a subfield of NLP focused on interpreting and understanding the meaning behind the language. It deals with sentiment analysis, intent recognition, entity recognition, and syntactic and semantic parsing. NLU enables machines to comprehend the "what" and "why" behind language.
+- [**Natural Language Understanding (NLU)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Understanding-(NLU)): NLU is a subfield of NLP focused on interpreting and understanding the meaning behind the language. It deals with sentiment analysis, intent recognition, entity recognition, and syntactic and semantic parsing. NLU enables machines to comprehend the "what" and "why" behind language.
 
-- [**Natural Language Generation (NLG)**](#natural-language-generation-nlg): NLG is another subfield of NLP focused on generating human-like language. This includes creating responses, summaries, translations, or texts based on input data. Examples of NLG include automated reporting, conversational responses in chatbots, and language translation.
+- [**Natural Language Generation (NLG)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Generation-(NLG)): NLG is another subfield of NLP focused on generating human-like language. This includes creating responses, summaries, translations, or texts based on input data. Examples of NLG include automated reporting, conversational responses in chatbots, and language translation.
 
 Together, NLU and NLG contribute to making systems that can understand and respond in natural language, completing the loop of human-machine language interaction within NLP.
 
