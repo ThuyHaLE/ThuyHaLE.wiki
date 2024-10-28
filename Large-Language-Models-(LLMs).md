@@ -4,7 +4,7 @@
 
 Prompts play a crucial role in using prompting engineering techniques to guide LLMs in generating desired outputs.
 
-### Basic Prompting Engineering Techniques
+### 1.1 Basic Prompting Engineering Techniques
 These fundamental strategies help design effective prompts:
 
 - **Task Definition**: Clearly define the task or objective to guide the model's behavior.
@@ -16,7 +16,7 @@ These fundamental strategies help design effective prompts:
 - **Progressive Prompting**: Break down complex tasks into manageable steps and provide progressive prompts.
 - **Relevance Emphasis**: Highlight key concepts or information to guide the model's attention.
 
-### Advanced Prompting Engineering Techniques
+### 1.2 Advanced Prompting Engineering Techniques
 These techniques enable more complex tasks and improve the reliability and performance of LLMs:
 
 - **Zero-shot Prompting**: Generate responses without specific examples or prior training on a task.
@@ -41,14 +41,14 @@ These techniques enable more complex tasks and improve the reliability and perfo
 
 ## 2. Pretrained Models
 
-### Closed-Source Models
+### 2.1 Closed-Source Models
 These models are developed by organizations that do not publicly release their weights or code, typically accessible through APIs:
 
 - **GPT-n (OpenAI)**: A powerful language model with billions of parameters, available via the OpenAI API.
 - **Gemini (Google DeepMind)**: Advanced models that are usually not open-sourced but accessible through Google's platforms.
 - **Claude (Anthropic)**: An advanced language model accessible via specific platforms or APIs.
 
-### Open-Source Models
+### 2.2 Open-Source Models
 These models are publicly released with their weights and code, allowing for downloading, fine-tuning, and deployment:
 
 - **BERT (Google)**: Bidirectional Encoder Representations from Transformers, effective for various NLP tasks.
@@ -84,11 +84,11 @@ Fine-tuning remains valuable for several reasons:
 - **Improved Performance**: Significant improvements in outputs by optimizing models for specific objectives.
 - **Customization and Control**: Greater control over model behavior to meet specific requirements.
 
-### General Process of Fine-Tuning
+### 4.1 General Process of Fine-Tuning
 1. **Data Preparation**: Gather and preprocess relevant data.
 2. **Choose Model**: Select a pre-trained model.
 3. **Initialization**: Load and initialize the model.
-4. **Fine-Tuning**: Train the model on task-specific data.
+4. **Fine-tuning**: Train the model on task-specific data.
 5. **Evaluation**: Assess model performance.
 6. **Refinement**: Adjust as needed.
 7. **Deployment**: Use the fine-tuned model for text generation tasks.
