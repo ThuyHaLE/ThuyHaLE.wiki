@@ -6,7 +6,7 @@ Natural Language Processing (NLP), Natural Language Understanding (NLU), and Nat
 
 Natural Language Technology (NLT) is an umbrella term encompassing various technologies and methodologies for processing and understanding human language.
 
-### Key Approaches and Techniques in NLT
+Key Approaches and Techniques in NLT:
 
 - **Machine Learning**:  
   Uses algorithms to learn from data and make predictions or decisions, applied in tasks like sentiment analysis, named entity recognition (NER), and text summarization.
