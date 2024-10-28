@@ -5,7 +5,7 @@
 ## 📝 My Notes
 ### 1. [Prediction]()
 ### 2. [Digital Image Processing]()
-### 3. [Natural Language Processing](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing)
+### 3. [Natural Language Processing](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(in-a-Big-Picture))
 #### 3.1. Subfields within NLP:
 - [**Natural Language Processing (NLP)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(NLP))
 - [**Natural Language Understanding (NLU)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Understanding-(NLU))
