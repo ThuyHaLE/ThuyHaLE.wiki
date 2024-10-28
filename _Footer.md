@@ -1,0 +1,12 @@
+---
+
+## 📅 Last Updated
+*Last updated on 2024-10-28.*
+
+## 📧 Contact
+*For any inquiries or collaboration opportunities, please reach out to me at [thuyha.le0590@gmail.com].*
+
+## 🔗 Useful Links
+- [GitHub Profile](https://github.com/ThuyHaLE)
+
+---
