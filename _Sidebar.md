@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-- [Home](https://github.com/ThuyHaLE/ThuyHaLE/wiki)
+## [Home](https://github.com/ThuyHaLE/ThuyHaLE/wiki)
   
 ## 📝 My Notes
 ### 1. [Prediction]()
