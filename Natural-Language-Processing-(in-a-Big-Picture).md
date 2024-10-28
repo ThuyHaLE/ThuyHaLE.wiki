@@ -1,5 +1,3 @@
-# Natural Language Processing (in a Big Picture)
-
 Natural Language Processing (NLP), Natural Language Understanding (NLU), and Natural Language Generation (NLG) are all closely related subfields within the broader field of Natural Language Technology (NLT).
 
 ---
