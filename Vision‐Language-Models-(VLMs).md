@@ -1,4 +1,3 @@
-# Vision-Language Models (VLMs)
 ## The Bridge Between Vision and Language
 
 ### 1. Motivation
