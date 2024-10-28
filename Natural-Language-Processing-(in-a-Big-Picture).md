@@ -2,7 +2,7 @@ Natural Language Processing (NLP), Natural Language Understanding (NLU), and Nat
 
 ---
 
-## Natural Language Technology (NLT)
+## 1. Natural Language Technology (NLT)
 
 Natural Language Technology (NLT) is an umbrella term encompassing various technologies and methodologies for processing and understanding human language.
 
@@ -28,7 +28,7 @@ Natural Language Technology (NLT) is an umbrella term encompassing various techn
 
 ---
 
-## NLP within NLT
+## 2. NLP within NLT
 
 Natural Language Processing (NLP) is a crucial subset of NLT, providing core techniques for understanding and generating both text and speech.
 
@@ -50,7 +50,7 @@ Together, NLU and NLG contribute to making systems that can understand and respo
 
 ---
 
-## Advancements in Natural Language Processing (NLP)
+## 3. Advancements in Natural Language Processing (NLP)
 - [**Retrieval-Augmented Generation (RAG)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Retrieval%E2%80%90Augmented-Generation-(RAG)): <Br>
 Retrieval-Augmented Generation (RAG) belongs primarily to the fields of Natural Language Processing (NLP) and Machine Learning (ML), particularly within the subfield of Conversational AI or Information Retrieval.
 - [**Vision‐Language Models (VLMs)**](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Vision%E2%80%90Language-Models-(VLMs)): <Br>
