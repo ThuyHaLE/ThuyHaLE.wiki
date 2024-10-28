@@ -1,5 +1,3 @@
-# Natural Language Processing (in a Big Picture)
-
 **Natural Language Processing (NLP)** focuses on enabling computers to understand human language in both written and verbal forms, involving machine learning and deep learning techniques.  
 Three main components that help machines understand natural language are (1) Tokenization, (2) Embedding, and (3) Model Architectures. 
 
