@@ -65,7 +65,7 @@ Text generation models can be categorized into two main types:
        - **Decoder-Only Transformers** (e.g., GPT-n): Focus on text generation tasks, processing information sequentially to predict the next word based on previous ones.
        - **Encoder-Decoder Transformers** (e.g., T5): Use both encoding and decoding for tasks like machine translation.
      
-     - **2.3.2 Large Language Models (LLMs)**: Deep learning models trained on massive amounts of text data to learn complex statistical relationships and generate high-quality text.
+     - **2.3.2 [Large Language Models (LLMs)](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Large-Language-Models-(LLMs))**: Deep learning models trained on massive amounts of text data to learn complex statistical relationships and generate high-quality text.
        - **Pretrained Models**: 
          - **Closed-Source Models**: Powerful models like GPT-3, Gemini, and Claude available via commercial APIs.
          - **Open-Source Models**: Customizable models like BERT, GPT-2, RoBERTa, and T5 available for download and fine-tuning.
