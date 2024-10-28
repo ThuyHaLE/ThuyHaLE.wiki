@@ -1,5 +1,3 @@
-# Retrieval-Augmented Generation (RAG)
-
 ## 1. Retrieval-Augmented Generation (RAG)
 Retrieval-augmented generation (RAG) enhances traditional generative models by combining information retrieval and text generation. It first understands queries (inputs) and then generates outputs by retrieving relevant information and generating text. This combination allows each model to compensate for the other's weaknesses, resulting in more accurate and relevant responses.
 
