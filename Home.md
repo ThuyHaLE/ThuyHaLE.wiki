@@ -10,7 +10,7 @@ This section contains notes on different problems and topics that I’m actively
 
 - **Problem 1**: [Prediction](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem1_Prediction)
 - **Problem 2**: [Digital Image Processing](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem2_Digital-Image-Processing)
-- **Problem 3**: [Natural Language Processing](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing)
+- **Problem 3**: [Natural Language Processing](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(in-a-Big-Picture))
 - **Problem 4**: [Data Analysis and Visualization](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem4_Data-Analysis-Visualization)
 
 ## 💼 My Projects
