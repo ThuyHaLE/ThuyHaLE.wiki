@@ -17,8 +17,13 @@ This section contains notes on different problems and topics that I’m actively
 
 Explore my projects with key applications and insights:
 
-- [**Recommendation System for Production Planning (Plastic Injection Molding)**](https://github.com/ThuyHaLE/Recommender_system):  
-  This project involves building a recommendation system to optimize production planning processes in plastic injection molding.
+- [**Recommendation System for Production Planning (Plastic Injection Molding)**](https://github.com/ThuyHaLE/Recommender_system)
+
+  A database-driven system that optimizes plastic injection molding production by generating efficient manufacturing plans. The system processes production orders and automatically creates detailed schedules for machines, molds, and materials while considering equipment capabilities and material requirements. This streamlined approach ensures optimal resource utilization and timely delivery of plastic parts.
+
+- [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE)
+
+  FrameFinderLE is an advanced image and video retrieval system that enhances CLIP's capabilities with hashtag-based refinement and user feedback. By accommodating imperfect human memory through flexible search parameters and intuitive filtering, it creates a more natural and effective way to find visual content.
 
 ## 🏆 My Competitions
 
