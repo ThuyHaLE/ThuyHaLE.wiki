@@ -1,49 +1,101 @@
-# Welcome to the ThuyHaLE Wiki!
 
-Welcome to my wiki! This space serves as a repository for my notes, projects, and competition entries, where you'll find detailed documentation on my learning, development, and contributions across various fields.
+# My Journey
+
+## Where it started
+
+I work in manufacturing — plastic injection molding specifically.
+
+The data was there. The machines, the orders, the specs — all of it existed.
+But planning was still done mostly by experience, and there was no system to turn that information into clearer decisions.
+
+That gap is what started everything.
 
 ---
 
-## 📝 My Notes
+## Step 1 — Excel, then a small planning tool
 
-Explore my notes on various topics and problems:
+My first attempt was simply organizing information in Excel.
+It helped, but updating it was manual and it couldn't really *reason* — only display.
+
+So I built a small rule-based Python tool to support order distribution across machines:
+match molds to machines, estimate lead time, and flag conflicts.
+
+It worked — but had clear limits.
+It couldn't adapt, and extending it meant manually rewriting rules.
+
+→ [Production Planning Support System (v1)](https://github.com/ThuyHaLE/Recommender_system)
+
+---
+
+## Step 2 — Going deeper to find better tools
+
+I knew what I wanted the system to do. I didn't yet have the skills to get there.
+
+So I spent time studying data science, machine learning, computer vision, and NLP.
+
+These are working notebooks from when I was actively learning — covering the techniques that later fed into my projects.
+
+Not polished tutorials. Just real notes from the process.
 
 - **Problem 1**: [Prediction](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem1_Prediction)
 - **Problem 2**: [Digital Image Processing](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem2_Digital-Image-Processing)
 - **Problem 3**: [Natural Language Processing](https://github.com/ThuyHaLE/ThuyHaLE/wiki/Natural-Language-Processing-(in-a-Big-Picture))
 - **Problem 4**: [Data Analysis and Visualization](https://github.com/ThuyHaLE/My-notes-projects-competions/tree/main/Problem4_Data-Analysis-Visualization)
 
----
+To apply what I was learning, I also joined competitions — mostly because they forced me to work on real problems under real constraints.
 
-## 💼 My Projects
+| Competition       | Topic                                   |
+| ----------------- | --------------------------------------- |
+| Kalapa 2023       | Vietnamese Medical Question Answering   |
+| Kalapa 2023       | Vietnamese Handwritten Text Recognition |
+| AngleHack 2024    | Image Analysis Tool for Heineken        |
+| AI Challenge 2024 | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE)|
 
-Check out my key projects with detailed applications:
+Competing taught me how to scope problems quickly and deliver workable solutions under pressure.
 
-- [**Recommendation System for Production Planning (Plastic Injection Molding)**](https://github.com/ThuyHaLE/Recommender_system): An efficient manufacturing planning system for plastic molding production.
-
-- [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE): An advanced image and video retrieval system using CLIP for improved search.
-
-- [**Recommendation System for Production Planning ver.2 (OptiMoldIQ)**](https://github.com/ThuyHaLE/OptiMoldIQ): A real-time production optimization system for plastic molding.
-
----
-
-## 🏆 My Competitions
-
-Here are my contributions to data science and AI competitions:
-
-- [**Kalapa Challenge 2023 - Vietnamese Medical Question Answering**](https://github.com/ThuyHaLE/VietnameseMedQA)
-- [**Kalapa Challenge 2023 - Vietnamese Handwritten Text Recognition**](https://github.com/ThuyHaLE/VietnameseHandwrittenTextRecognition)
-- [**Angle Hack 2024 - Heineken’s Image Analysis Tool**](https://github.com/duongtruongbinh/hackhcmc-AIO_CGLG2.0)
-- [**AI Challenge 2024 - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE)
+This period shifted my focus from building tools to understanding how decisions could be modeled.
 
 ---
 
-## 🔗 Some API Applications
+## Step 3 — Realizing coordination matters more than prediction
 
-Explore my work on API applications for better functionality and integration:
+After going deep into individual ML techniques, I kept running into the same wall:
 
-- [API Applications](#)
+A single model isn't a system.
+Knowing *what will happen* doesn't tell you *what to do next*.
+
+The planning problem needed something different — multiple components working together, passing context, and making decisions that combine into a coherent plan.
+
+That’s when workflow orchestration and multi-agent design started making sense to me.
 
 ---
 
-Feel free to explore each section for more details on my work and insights!
+## Step 4 — Coming back to the original problem
+
+With a different mental model, I rebuilt the planning system from scratch.
+
+This time with real architecture:
+each module handles one responsibility,
+modules are composed into workflows,
+and everything is observable — you can see what ran, what failed, and why.
+
+→ [OptiMoldIQ](https://github.com/ThuyHaLE/OptiMoldIQ)
+
+The system has evolved through five milestones — from a core data pipeline to a browser-based control panel that non-technical users can operate without touching code.
+
+---
+
+## Key Takeaways
+
+A few things I'd tell myself at Step 1:
+
+**Build first, understand later.**
+The clunky rule-based tool revealed the real requirements. Reading alone wouldn’t have.
+
+**The hard part is usually coordination.**
+Most real problems aren't about a more accurate model — they're about how information flows and how decisions connect.
+
+**Domain knowledge is a real advantage.**
+The system is designed the way it is *because* it reflects real manufacturing constraints.
+That specificity isn't a limitation — it's what makes it useful.
+
