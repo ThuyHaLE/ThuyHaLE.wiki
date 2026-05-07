@@ -77,7 +77,7 @@ This period shifted my focus from building tools to understanding how decisions 
 **Problem:** Survival analysis task — predict the probability that a wildfire will reach within 5 km of an evacuation zone within 12 / 24 / 48 / 72 hours, using only data from the first 5 hours after ignition.
 
 **Approach:** 
-The core challenge wasn't modeling — it was preventing the model from learning the wrong thing. EDA revealed that the strongest raw predictor (`dist_min_ci_0_5h`) and several top features were actually data quality proxies (observation density, perimeter count), not fire behavior signals. Left unchecked, models would learn "well-observed close fires are dangerous" rather than actual fire spread physics.
+The core challenge was preventing the model from learning the wrong thing — not architecture or tuning. EDA revealed that the strongest raw predictor (`dist_min_ci_0_5h`) and several top features were actually data quality proxies (observation density, perimeter count), not fire behavior signals. Left unchecked, models would learn "well-observed close fires are dangerous" rather than actual fire spread physics.
 
 To address this: removed the raw distance feature from model input, then synthesized compound features encoding ETA estimates, directional threat, growth-distance interactions, and data quality weights. Used permutation-based feature selection independently per model. Ensemble of four survival models (RSF, GradientBoosting, Coxnet, CGB) with weight optimization and post-hoc temperature scaling per horizon.
 
@@ -86,7 +86,7 @@ Beyond the model, built an interactive React dashboard layering 13 interpretable
 **Result:** Public LB 0.96253 · Private LB 0.95847
 (Hybrid Score: 0.3 × C-index + 0.7 × Brier)
 
-**Key takeaway:** A well-structured feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal. The harder problem was recognizing what the model was actually learning — and deliberately removing the shortcut.
+**Key takeaway:** A feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal — but only if you first recognize what the model is actually learning and deliberately remove the shortcut.
 
 </details>
 
