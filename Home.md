@@ -83,7 +83,7 @@ To address this: removed the raw distance feature from model input, then synthes
 
 Beyond the model, built an interactive React dashboard layering 13 interpretable alarm signals on top of raw probabilities — so emergency managers understand *why* a fire is risky, not just *how likely* it is.
 
-**Result:** Public LB 0.96448 · Private LB 0.95008
+**Result:** Public LB 0.96253 · Private LB 0.95847
 (Hybrid Score: 0.3 × C-index + 0.7 × Brier)
 
 **Key takeaway:** A well-structured feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal. The harder problem was recognizing what the model was actually learning — and deliberately removing the shortcut.
