@@ -60,7 +60,7 @@ This period shifted my focus from building tools to understanding how decisions 
 <details>
 <summary>Competition Details</summary>
 
-### **Project:** Bailout – Production Scheduling Assistant
+### Bailout – Production Scheduling Assistant
 
 **Problem:** Small factories often depend on a single coordinator who holds all scheduling logic in their head. When that person is absent, production stops — not from lack of data, but because experience was never encoded into a reusable form.
 
@@ -72,7 +72,7 @@ This period shifted my focus from building tools to understanding how decisions 
 
 ---
 
-### **Project:** FRAS – Fire Risk Assessment System
+### FRAS – Fire Risk Assessment System
 
 **Problem:** Survival analysis task — predict the probability that a wildfire will reach within 5 km of an evacuation zone within 12 / 24 / 48 / 72 hours, using only data from the first 5 hours after ignition.
 
