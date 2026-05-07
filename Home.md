@@ -44,16 +44,50 @@ Not polished tutorials. Just real notes from the process.
 
 To apply what I was learning, I also joined competitions — mostly because they forced me to work on real problems under real constraints.
 
-| Competition       | Topic                                   |
-| ----------------- | --------------------------------------- |
-| Kalapa 2023       | Vietnamese Medical Question Answering   |
-| Kalapa 2023       | Vietnamese Handwritten Text Recognition |
-| AngleHack 2024    | Image Analysis Tool for Heineken        |
-| AI Challenge 2024 | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE)|
+| Year | Competition | Topic |
+|------|-------------|-------|
+| 2023 | Kalapa | Vietnamese Medical Question Answering |
+| 2023 | Kalapa | Vietnamese Handwritten Text Recognition |
+| 2024 | AngleHack | Image Analysis Tool for Heineken |
+| 2024 | AI Challenge | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE) |
+| 2026 | LotusHack | [**Bailout – Production Scheduling Assistant**](https://github.com/ThuyHaLE/Bailout) |
+| 2026 | WiDS Datathon | [**FRAS — Fire Risk Assessment System**](https://github.com/ThuyHaLE/FRAS) |
 
 Competing taught me how to scope problems quickly and deliver workable solutions under pressure.
 
 This period shifted my focus from building tools to understanding how decisions could be modeled.
+
+<details>
+<summary>Competition Details</summary>
+
+### **Project:** Bailout – Production Scheduling Assistant
+
+**Problem:** Small factories often depend on a single coordinator who holds all scheduling logic in their head. When that person is absent, production stops — not from lack of data, but because experience was never encoded into a reusable form.
+
+**Approach:** Built a two-layer system: a deterministic recommendation engine (weighted capacity matrix with time decay, mold-machine matching, cross-machine deduplication) paired with an LLM used strictly as a translator — explaining outputs in plain language without touching the decision logic. All ranking runs in code; the LLM only makes results readable to non-technical staff. A validation layer checks every LLM response against ground truth before it reaches the user.
+
+**Key takeaway:** The boundary between "what the system decides" and "what the LLM explains" is what makes the system trustworthy enough to use in production. Complex scheduling doesn't require complex AI — it requires a well-structured data pipeline and a clear separation of responsibilities.
+
+**Result:** Rank #102 (↑23) · 63.3/100
+
+---
+
+### **Project:** FRAS – Fire Risk Assessment System
+
+**Problem:** Survival analysis task — predict the probability that a wildfire will reach within 5 km of an evacuation zone within 12 / 24 / 48 / 72 hours, using only data from the first 5 hours after ignition.
+
+**Approach:** 
+The core challenge wasn't modeling — it was preventing the model from learning the wrong thing. EDA revealed that the strongest raw predictor (`dist_min_ci_0_5h`) and several top features were actually data quality proxies (observation density, perimeter count), not fire behavior signals. Left unchecked, models would learn "well-observed close fires are dangerous" rather than actual fire spread physics.
+
+To address this: removed the raw distance feature from model input, then synthesized compound features encoding ETA estimates, directional threat, growth-distance interactions, and data quality weights. Used permutation-based feature selection independently per model. Ensemble of four survival models (RSF, GradientBoosting, Coxnet, CGB) with weight optimization and post-hoc temperature scaling per horizon.
+
+Beyond the model, built an interactive React dashboard layering 13 interpretable alarm signals on top of raw probabilities — so emergency managers understand *why* a fire is risky, not just *how likely* it is.
+
+**Public LB:** 0.96448 (Hybrid Score: 0.3 × C-index + 0.7 × Brier)
+
+**Key takeaway:** A well-structured feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal. The harder problem was recognizing what the model was actually learning — and deliberately removing the shortcut.
+
+</details>
 
 ---
 
@@ -98,4 +132,3 @@ Most real problems aren't about a more accurate model — they're about how info
 **Domain knowledge is a real advantage.**
 The system is designed the way it is *because* it reflects real manufacturing constraints.
 That specificity isn't a limitation — it's what makes it useful.
-
