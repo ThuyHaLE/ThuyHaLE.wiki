@@ -49,9 +49,12 @@ To apply what I was learning, I also joined competitions — mostly because they
 | 2023 | Kalapa | Vietnamese Medical Question Answering |
 | 2023 | Kalapa | Vietnamese Handwritten Text Recognition |
 | 2024 | AngleHack | Image Analysis Tool for Heineken |
-| 2024 | AI Challenge | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/FrameFinderLE) |
+| 2024 | AI Challenge | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/SceneSeek)¹ |
 | 2026 | LotusHack | [**Bailout – Production Scheduling Assistant**](https://github.com/ThuyHaLE/Bailout) |
 | 2026 | WiDS Datathon | [**FRAS — Fire Risk Assessment System**](https://github.com/ThuyHaLE/FRAS) |
+| 2026 | AI Challenge | [**SceneSeek - Interactive Video Retrieval System**](https://github.com/ThuyHaLE/SceneSeek) |
+
+¹ *This repo was renamed and further developed into **SceneSeek** (see the 2026 entry below) — these two entries refer to the same repository, not two separate projects.*
 
 Competing taught me how to scope problems quickly and deliver workable solutions under pressure.
 
