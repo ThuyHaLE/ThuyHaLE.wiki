@@ -73,7 +73,7 @@ This period shifted my focus from building tools to understanding how decisions 
 
 **Key takeaway:** The boundary between "what the system decides" and "what the LLM explains" is what makes the system trustworthy enough to use in production. Complex scheduling doesn't require complex AI — it requires a well-structured data pipeline and a clear separation of responsibilities.
 
-**Result:** Ranked #79 of 197 teams (63.3/100 normalized score)
+**Result:** Ranked #79 of 197 teams (63.3/100 normalized score), competing solo
 
 ---
 
@@ -88,7 +88,7 @@ To address this: removed the raw distance feature from model input, then synthes
 
 Beyond the model, built an interactive React dashboard layering 13 interpretable alarm signals on top of raw probabilities — so emergency managers understand *why* a fire is risky, not just *how likely* it is.
 
-**Result:** Public LB 0.96253 · Private LB 0.95847
+**Result:** Public LB 0.96253 · Private LB 0.95847, competing solo
 (Hybrid Score: 0.3 × C-index + 0.7 × Brier)
 
 **Key takeaway:** A feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal — but only if you first recognize what the model is actually learning and deliberately remove the shortcut.
