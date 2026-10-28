@@ -50,11 +50,13 @@ To apply what I was learning, I also joined competitions — mostly because they
 | 2023 | Kalapa | Vietnamese Handwritten Text Recognition |
 | 2024 | AngleHack | Image Analysis Tool for Heineken |
 | 2024 | AI Challenge | [**FrameFinderLE - Event Search in Videos**](https://github.com/ThuyHaLE/SceneSeek)¹ |
-| 2026 | LotusHack | [**Bailout – Production Scheduling Assistant**](https://github.com/ThuyHaLE/Bailout) |
+| 2026 | LotusHack | [**Bailout – Production Scheduling Assistant**](https://github.com/ThuyHaLE/Bailout)² |
 | 2026 | WiDS Datathon | [**FRAS — Fire Risk Assessment System**](https://github.com/ThuyHaLE/FRAS) |
 | 2026 | AI Challenge | [**SceneSeek - Interactive Video Retrieval System**](https://github.com/ThuyHaLE/SceneSeek) |
 
-¹ *This repo was renamed and further developed into **SceneSeek** (see the 2026 entry below) — these two entries refer to the same repository, not two separate projects.*
+¹ *This repo was renamed and further developed into **SceneSeek** (see the 2026 entry above) — these two entries refer to the same repository, not two separate projects.*
+
+² *Bailout is a standalone idea built for a 48-hour hackathon, using simplified data. It targets the same domain as OptiMoldIQ and could be added on to it later, but that would need further development.*
 
 Competing taught me how to scope problems quickly and deliver workable solutions under pressure.
 
@@ -71,7 +73,7 @@ This period shifted my focus from building tools to understanding how decisions 
 
 **Key takeaway:** The boundary between "what the system decides" and "what the LLM explains" is what makes the system trustworthy enough to use in production. Complex scheduling doesn't require complex AI — it requires a well-structured data pipeline and a clear separation of responsibilities.
 
-**Result:** Rank #102 (↑23) · 63.3/100
+**Result:** Ranked #79 of 197 teams (63.3/100 normalized score)
 
 ---
 
