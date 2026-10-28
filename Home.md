@@ -5,8 +5,7 @@
 
 I work in manufacturing — plastic injection molding specifically.
 
-The data was there. The machines, the orders, the specs — all of it existed.
-But planning was still done mostly by experience, and there was no system to turn that information into clearer decisions.
+The data existed: machines, orders, specs. But it was scattered and not structured for decisions, and planning was still done mostly by experience.
 
 That gap is what started everything.
 
@@ -56,7 +55,9 @@ To apply what I was learning, I also joined competitions — mostly because they
 
 ¹ *This repo was renamed and further developed into **SceneSeek** (see the 2026 entry above) — these two entries refer to the same repository, not two separate projects.*
 
-² *Bailout is a standalone idea built for a 48-hour hackathon, using simplified data. It targets the same domain as OptiMoldIQ and could be added on to it later, but that would need further development.*
+² *Bailout is a standalone idea built for a 48-hour hackathon, using simplified data. It targets the same domain as OptiMoldIQ (Step 4) and could be added on to it later, but that would need further development.*
+
+*Timeline note: the 2023-2024 competitions came before OptiMoldIQ (Step 4, 2025). The 2026 entries came after it, as a way to test the same ideas, like keeping decision logic separate from explanation, on new problems.*
 
 Competing taught me how to scope problems quickly and deliver workable solutions under pressure.
 
@@ -88,8 +89,9 @@ To address this: removed the raw distance feature from model input, then synthes
 
 Beyond the model, built an interactive React dashboard layering 13 interpretable alarm signals on top of raw probabilities — so emergency managers understand *why* a fire is risky, not just *how likely* it is.
 
-**Result:** Public LB 0.96253 · Private LB 0.95847, competing solo
-(Hybrid Score: 0.3 × C-index + 0.7 × Brier)
+**Result:** Public LB 0.96253 · Private LB 0.95847 (competing solo)
+
+Hybrid Score: 0.3 × C-index + 0.7 × Brier
 
 **Key takeaway:** A feature engineering pipeline that encodes domain physics beats a stronger model trained on the raw signal — but only if you first recognize what the model is actually learning and deliberately remove the shortcut.
 
@@ -110,9 +112,9 @@ That’s when workflow orchestration and multi-agent design started making sense
 
 ---
 
-## Step 4 — Coming back to the original problem
+## Step 4 — Coming back to the original problem (2025)
 
-With a different mental model, I rebuilt the planning system from scratch.
+With a different mental model, I rebuilt the planning system from scratch, **including preparing the data it runs on**.
 
 This time with real architecture:
 each module handles one responsibility,
